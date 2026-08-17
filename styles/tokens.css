@@ -1,0 +1,20 @@
+:root {
+  --ink: #14213D;
+  --ink-soft: #1E2E52;
+  --paper: #F7F5F0;
+  --surface: #FFFFFF;
+  --marigold: #E2933C;
+  --marigold-deep: #C97A24;
+  --green: #2F9E44;
+  --green-soft: #E5F4E8;
+  --amber: #E0A106;
+  --amber-soft: #FBF0D6;
+  --red: #D64545;
+  --red-soft: #FBE6E6;
+  --slate: #5B6472;
+  --slate-100: #E4E1D8;
+  --text: #1C1F26;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+}
